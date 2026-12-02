@@ -60,6 +60,13 @@ nav a:visited {
 nav a:hover {
         color: #002868;
 }
+video {
+        width: 100%;
+        max-width: 650px;
+        max-height: 500px;
+        height: auto;
+        display: block;
+}
 form {
         display: grid;
         grid-template-rows: auto;
@@ -266,8 +273,8 @@ footer {
         background-repeat: no-repeat;
 }
 .biltmore-background {
-        background: linear-gradient(rgba(255,255,255,0.85), rgba(255,255,255,0.85)),
-        url("Images/biltmore2.png");
+        background: linear-gradient(rgba(255,255,255,0.8), rgba(255,255,255,0.8)),
+        url("Images/biltmore.png");
         background-size: cover;
         background-position: center;
         background-repeat: no-repeat;
