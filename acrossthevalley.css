@@ -60,6 +60,29 @@ nav a:visited {
 nav a:hover {
         color: #002868;
 }
+form {
+        display: grid;
+        grid-template-rows: auto;
+        grid-template-columns: 10em 1fr;
+        grid-gap: 1em;
+        gap: 1em;
+        width: 60%;
+        min-width: 30em;
+}
+input, textarea {
+        margin-bottom: 0.5em;
+}
+input[type="submit"] {
+        grid-column: 2;
+        width: 9em;
+}
+form fieldset {
+        grid-column: 1 / 3;
+        border: 1px solid #CE5C17;
+        border-radius: 4px;
+        padding: 0.75em 1em;
+        margin: 0.5em 0;
+}
 #homehero {
         height: 300px;
         background-image: url("Images/camelback.png");
@@ -229,7 +252,7 @@ footer {
         background-repeat: no-repeat;
 }
 .castles-background {
-        background: linear-gradient(rgba(255,255,255,0.85), rgba(255,255,255,0.85)),
+        background: linear-gradient(rgba(255,255,255,0.8), rgba(255,255,255,0.8)),
         url("Images/castles2.png");
         background-size: cover;
         background-position: center;
@@ -333,6 +356,69 @@ footer {
         background-position: center;
         background-repeat: no-repeat;
 }
+.capitol-background {
+        background: linear-gradient(rgba(255,255,255,0.85), rgba(255,255,255,0.85)),
+        url("Images/capitol.png");
+        background-size: cover;
+        background-position: center;
+        background-repeat: no-repeat;
+}
+.natural-background {
+        background: linear-gradient(rgba(255,255,255,0.8), rgba(255,255,255,0.8)),
+        url("Images/naturalmuse.png");
+        background-size: cover;
+        background-position: center;
+        background-repeat: no-repeat;
+}
+.botanical-background {
+        background: linear-gradient(rgba(255,255,255,0.83), rgba(255,255,255,0.83)),
+        url("Images/botanical.png");
+        background-size: cover;
+        background-position: center;
+        background-repeat: no-repeat;
+}
+.heard-background {
+        background: linear-gradient(rgba(255,255,255,0.8), rgba(255,255,255,0.8)),
+        url("Images/heardmuse.png");
+        background-size: cover;
+        background-position: center;
+        background-repeat: no-repeat;
+}
+.japanese-background {
+        background: linear-gradient(rgba(255,255,255,0.8), rgba(255,255,255,0.8)),
+        url("Images/friendship.png");
+        background-size: cover;
+        background-position: center;
+        background-repeat: no-repeat;
+}
+.instrument-background {
+        background: linear-gradient(rgba(255,255,255,0.8), rgba(255,255,255,0.8)),
+        url("Images/instrument.png");
+        background-size: cover;
+        background-position: center;
+        background-repeat: no-repeat;
+}
+.art-background {
+        background: linear-gradient(rgba(255,255,255,0.8), rgba(255,255,255,0.8)),
+        url("Images/artmuse.png");
+        background-size: cover;
+        background-position: center;
+        background-repeat: no-repeat;
+}
+.zoo-background {
+        background: linear-gradient(rgba(255,255,255,0.8), rgba(255,255,255,0.8)),
+        url("Images/zoo.png");
+        background-size: cover;
+        background-position: center;
+        background-repeat: no-repeat;
+}
+.wonder-background {
+        background: linear-gradient(rgba(255,255,255,0.8), rgba(255,255,255,0.8)),
+        url("Images/wonder.png");
+        background-size: cover;
+        background-position: center;
+        background-repeat: no-repeat;
+}
 #atthero {
         height: 300px;
         background-image: url("Images/fashionsquare.png");
@@ -342,6 +428,24 @@ footer {
 #parkhero {
         height: 300px;
         background-image: url("Images/camelback2.png");
+        background-size: cover;
+        background-position: center;
+}
+#musehero {
+        height: 300px;
+        background-image: url("Images/artmuse3.png");
+        background-size: cover;
+        background-position: center;
+}
+#maphero {
+        height: 300px;
+        background-image: url("Images/maphero2.png");
+        background-size: cover;
+        background-position: center;
+}
+#contacthero {
+        height: 300px;
+        background-image: url("Images/botanical.png");
         background-size: cover;
         background-position: center;
 }
